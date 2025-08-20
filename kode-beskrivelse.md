@@ -6,6 +6,12 @@ Du kan finde flowcharts [**HER**](https://www.figma.com/board/xMeQynZLcqX1pbYHT2
 
 ## Landing page
 
-### initApp
-sældkgjaælkfegdj
+### initApp kræver data navn
+hent data i localStorage med det tilsendte navn
+er der data
+ja: send data videre til evaluateData 
+nej: lav tomt data sæt, gem det og send det videre til evaluateData 
+
+### evaluateData kræver at modtage data
+
 
