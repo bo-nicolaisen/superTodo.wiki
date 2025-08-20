@@ -15,3 +15,18 @@ nej: lav tomt data sæt, gem det og send det videre til evaluateData
 ### evaluateData kræver at modtage data
 
 
+### buildLandingPage skal modtage data liste
+loop igennen liste og gør følgende med hvert element:
+opret en container til card.
+tilføj tekst felt til navn
+indsæt edit ikon
+tilføj klikfunktion til edit ikon, kald editList
+indsæt skrald
+
+### editList
+
+
+
+
+
+
