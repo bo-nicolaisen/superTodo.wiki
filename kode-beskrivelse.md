@@ -1,0 +1,1 @@
+funktioner variabler og data struktur for min toDo app
