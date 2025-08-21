@@ -7,23 +7,32 @@ Du kan finde flowcharts [**HER**](https://www.figma.com/board/xMeQynZLcqX1pbYHT2
 ## Landing page
 
 ### initApp kræver data navn
-hent data i localStorage med det tilsendte navn
-er der data
-ja: send data videre til evaluateData 
-nej: lav tomt data sæt, gem det og send det videre til evaluateData 
+* hent data i localStorage med det tilsendte navn
+* send resultatat videre til evaluateData 
 
 ### evaluateData kræver at modtage data
+* er der data
+* ja: send data videre til buildLandingPage 
+* nej: lav tomt data sæt, gem det og send det videre til buildLandingPage  
+
+### buildLandingPage skal modtage data liste og skal kende liste visning dom elementet
+* loop igennen liste og gør følgende med hvert element:
+* opret en container til card.
+* tilføj en tilføj klikfunktion til container der kalder showList med liste id
+* tilføj tekst felt til navn
+
+* indsæt edit ikon
+* tilføj klikfunktion til edit ikon, som kalder editList med liste id
+
+* indsæt slet ikon
+* tilføj klikfunktion til slet ikon, som kalder deleteList med liste id
+
+* tilføj container  til liste visning dom elementet
 
 
-### buildLandingPage skal modtage data liste
-loop igennen liste og gør følgende med hvert element:
-opret en container til card.
-tilføj tekst felt til navn
-indsæt edit ikon
-tilføj klikfunktion til edit ikon, kald editList
-indsæt skrald
 
-### editList
+### editList skal bruge liste id
+
 
 
 
