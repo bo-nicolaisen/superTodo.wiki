@@ -16,6 +16,12 @@ Du kan finde flowcharts [**HER**](https://www.figma.com/board/xMeQynZLcqX1pbYHT2
 * nej: lav tomt data sæt, gem det og send det videre til buildLandingPage  
 
 ### buildLandingPage skal modtage data liste og skal kende liste visning dom elementet
+* er listen tom
+* ja:
+* opret tekst element med teksten lav en ny liste
+* tilføj elementet til liste visning dom elementet
+
+* ellers:
 * loop igennen liste og gør følgende med hvert element:
 * opret en container til card.
 * tilføj en tilføj klikfunktion til container der kalder showList med liste id
